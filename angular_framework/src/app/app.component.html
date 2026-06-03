@@ -1,0 +1,21 @@
+<div class="main">
+  <h1>{{ header }}</h1>
+
+  <hr>
+
+  <div>
+    <label for="msgInput">Message to Display:</label>
+    <input 
+      type="text" 
+      id="msgInput"
+      [(ngModel)]="userInput"
+      placeholder="Enter your message here..."
+    />
+    <button class="btn-primary"(click)="displayMessage()">Display Message</button>
+  </div>
+
+  <br>
+
+  <h3>{{ displayedMessage }}</h3>
+</div>
+
